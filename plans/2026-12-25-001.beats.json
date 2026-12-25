@@ -1,0 +1,135 @@
+{
+ "title": "히라가나 순서, 한 문장으로",
+ "source": [
+  "Vku9dtx0vn8",
+  "HkW8jOGznn0"
+ ],
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "히라가나 순서,\n아직 헷갈려요?",
+     "props": [
+      "T:あ:red",
+      "question"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "가로줄 첫 글자만\n잡으면 돼요.",
+     "props": [
+      "bulb",
+      "arrowright"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "あ か さ た な\n아 카 사 타 나",
+     "props": [
+      "T:あかさたな:blue"
+     ],
+     "pose": "point",
+     "say": "ア、カ、サ、タ、ナ。"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "이렇게 외워요.\n\"아까 샀다, 나!\"",
+     "props": [
+      "bag",
+      "check"
+     ],
+     "pose": "pocket",
+     "say": "이렇게 외워요. 아까 샀다, 나!"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "は ま や ら わ\n하 마 야 라 와",
+     "props": [
+      "T:はまやらわ:blue"
+     ],
+     "pose": "point",
+     "say": "ハ、マ、ヤ、ラ、ワ。"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "\"하마야,\n라면 와!\"",
+     "props": [
+      "hippo",
+      "ramen"
+     ],
+     "pose": "point",
+     "say": "하마야, 라면 와!"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "마지막 ん은\n하마의 대답, \"응!\"",
+     "props": [
+      "T:ん:red",
+      "hippo"
+     ],
+     "pose": "think",
+     "say": "마지막 글자는 하마의 대답, 응!"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "아까 샀다 나,\n하마야 라면 와,\n응!",
+     "props": [
+      "bag",
+      "hippo",
+      "ramen"
+     ],
+     "pose": "pocket",
+     "say": "아까 샀다 나, 하마야 라면 와, 응!"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "각 줄 안에서는\n아 이 우 에 오\n순서예요.",
+     "props": [
+      "T:あいうえお:blue"
+     ],
+     "pose": "think",
+     "say": "각 줄 안에서는 아, 이, 우, 에, 오 순서예요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "그럼 な 다음\n첫 글자는?\n댓글로!",
+     "props": [
+      "T:な:red",
+      "question"
+     ],
+     "pose": "shrug",
+     "say": "그럼 나 다음에 오는 첫 글자는 뭘까요? 댓글로 남겨 주세요."
+    }
+   ]
+  }
+ ]
+}
