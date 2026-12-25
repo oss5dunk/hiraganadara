@@ -83,7 +83,8 @@ def call(method, url, params=None):
         except Exception:
             body = {}
         err = body.get("error", {})
-        sys.exit(f"Instagram API error {e.code}: {err.get('message', 'unknown')} (code {err.get('code')})")
+        sys.exit(f"Instagram API error {e.code}: {err.get('message', 'unknown')} (code {err.get('code')}) subcode={err.get('error_subcode')} title={err.get('error_user_title')!r} "
+                 f"detail={err.get('error_user_msg')!r} trace={err.get('fbtrace_id')}")
 
 
 def gh(*args, check=True):
