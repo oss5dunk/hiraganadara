@@ -4,7 +4,7 @@
 - `.github/workflows/publish-reel.yml`이 15분마다 확인하고, 마지막 게시 후 24시간이 지나면 1편 게시합니다.
 - 대기열 = 초안 릴리스 `reel-<이름>`. 추가: `python scripts/queue_reel.py <이름>`, 상태: `python scripts/check_status.py`
 - 인스타 계정 `hiraganadara`. 토큰은 만료 없는 시스템 사용자 토큰. 바꾸면 `python scripts/refresh_token.py --push-secret`
-- **첫 편은 사용자 확인 후에 대기열에 넣습니다.**
+- 음성 검사(장면별 받아쓰기)를 통과하면 사용자 확인 없이 대기열에 넣습니다 (2026-12-25 지시).
 
 ## 대본 규칙
 - 원본의 암기 문구·예문은 그대로 쓰지 않고 새로 만듭니다. 일본어 사실은 확인합니다.
