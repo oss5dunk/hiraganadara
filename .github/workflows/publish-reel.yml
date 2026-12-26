@@ -2,11 +2,11 @@ name: publish-reel
 
 # Posts the next queued reel (draft release `reel-*`) to Instagram once a day.
 # Posts one reel every 24 hours (not at a fixed clock time). The schedule just polls every
-# 3 hours (slowed while Instagram rejects media_publish with 2207085, 2026-12-25); each run is a no-op unless the account's last post is
+# 15 minutes; each run is a no-op unless the account's last post is
 # 24h or older (--min-gap-hours 24). Delayed or dropped polls only shift the next post a bit.
 on:
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
