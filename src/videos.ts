@@ -25,4 +25,8 @@ export const VIDEOS: readonly VideoEntry[] = [
     name: "2026-12-25-001",
     thumb: { kicker: "왕초보 일본어 60초", line1: "히라가나 순서", line2: "한 문장 끝?", props: ["bag", "hippo"], pose: "point", tagline: "아까 샀다 나, ___ 라면 와!" },
   },
+  {
+    name: "2026-12-25-002",
+    thumb: { kicker: "왕초보 일본어 60초", line1: "あいうえお", line2: "그림으로 끝", props: ["gift", "house"], pose: "point", tagline: "あお는 무슨 뜻?" },
+  },
 ];

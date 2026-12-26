@@ -1,0 +1,136 @@
+{
+ "title": "あ줄, 그림으로 외우기",
+ "source": [
+  "qYGMSFXWixQ"
+ ],
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "히라가나 첫 다섯 글자,\n그림으로 외워요.",
+     "props": [
+      "T:あいうえお:blue"
+     ],
+     "pose": "shrug",
+     "say": "히라가나 첫 다섯 글자, 그림으로 외워 봐요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "あ 아\n\"아! 선물이다\"",
+     "props": [
+      "T:あ:red",
+      "gift"
+     ],
+     "pose": "point",
+     "say": "첫 번째 글자는, 아! 리본 묶은 선물이에요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "い 이\n젓가락 2개, 이!",
+     "props": [
+      "T:い:red",
+      "chopsticks"
+     ],
+     "pose": "point",
+     "say": "두 번째는 젓가락 두 개, 숫자 이처럼 읽어요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "う 우\n\"우, 배불러\"",
+     "props": [
+      "T:う:red",
+      "ramen"
+     ],
+     "pose": "think",
+     "say": "세 번째는 배가 볼록한 옆모습, 우, 배불러!"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "え 에\n\"에, 벌써?\"",
+     "props": [
+      "T:え:red",
+      "clock"
+     ],
+     "pose": "shrug",
+     "say": "네 번째는 지각해서 뛰는 사람, 에, 벌써 시간이!"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "お 오\n\"오, 나이스 샷!\"",
+     "props": [
+      "T:お:red",
+      "flag"
+     ],
+     "pose": "point",
+     "say": "다섯 번째는 골프 치는 사람, 오, 나이스 샷!"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "あ い う え お\n아 이 우 에 오",
+     "props": [
+      "T:あいうえお:blue"
+     ],
+     "pose": "point",
+     "say": "あ、い、う、え、お。"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "いえ 이에\n집",
+     "props": [
+      "T:いえ:blue",
+      "house"
+     ],
+     "pose": "point",
+     "say": "두 글자를 붙이면 벌써 단어가 돼요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "あい 사랑\nうえ 위",
+     "props": [
+      "T:あい:blue",
+      "T:うえ:blue"
+     ],
+     "pose": "pocket",
+     "say": "あい、うえ。"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "그럼 あお는\n무슨 뜻일까?\n댓글로!",
+     "props": [
+      "T:あお:red",
+      "question"
+     ],
+     "pose": "shrug",
+     "say": "그럼 이 단어는 무슨 뜻일까요? 댓글로 남겨 주세요."
+    }
+   ]
+  }
+ ]
+}

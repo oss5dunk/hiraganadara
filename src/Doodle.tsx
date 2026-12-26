@@ -255,6 +255,30 @@ const Ramen: React.FC = () => (
   </g>
 );
 
+const Gift: React.FC = () => (
+  <g>
+    <rect x="34" y="78" width="132" height="98" rx="6" fill="#ffd84d" {...L} />
+    <path d="M100 78 V176 M34 118 H166" stroke={RED} strokeWidth="14" />
+    <path d="M100 76 Q52 74 58 44 Q80 24 100 76 Q120 24 142 44 Q148 74 100 76 Z" fill="#ee6a5b" {...L} />
+  </g>
+);
+
+const Chopsticks: React.FC = () => (
+  <g strokeLinecap="round" fill="none">
+    <path d="M62 24 L84 178 M138 24 L116 178" stroke={INK} strokeWidth="24" />
+    <path d="M62 24 L84 178 M138 24 L116 178" stroke="#d99a5b" strokeWidth="15" />
+  </g>
+);
+
+const House: React.FC = () => (
+  <g>
+    <rect x="44" y="90" width="112" height="86" fill="#fff" {...L} />
+    <path d="M24 96 L100 30 L176 96 Z" fill="#e0443a" {...L} />
+    <rect x="86" y="124" width="30" height="52" fill="#b98a5e" {...L} />
+    <rect x="54" y="112" width="24" height="24" fill="#cfe6ff" {...L} strokeWidth="3" />
+  </g>
+);
+
 const T_FS = 92;
 const unitW = (name: string): number => (name.startsWith("T:") ? Math.max(200, name.split(":")[1].length * T_FS * 1.02 + 24) : 200);
 
@@ -295,6 +319,9 @@ const PROPS: Record<string, React.FC> = {
   bag: Bag,
   hippo: Hippo,
   ramen: Ramen,
+  gift: Gift,
+  chopsticks: Chopsticks,
+  house: House,
 };
 
 const PropView: React.FC<{ name: string; k: number; delay: number }> = ({ name, k, delay }) => {
