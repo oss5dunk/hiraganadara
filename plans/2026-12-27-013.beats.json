@@ -1,0 +1,124 @@
+{
+ "title": "인쇄체와 손글씨",
+ "source": [
+  "EHJgXHrn7fk"
+ ],
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "배운 글자가\n다르게 보인다면?",
+     "props": [
+      "T:き:blue:gothic",
+      "T:き:red"
+     ],
+     "pose": "shrug",
+     "say": "분명히 배운 글자인데, 다르게 보인 적 있죠?"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "き 키\n아래가 붙거나 떨어지거나",
+     "props": [
+      "T:き:blue:gothic",
+      "T:き:red"
+     ],
+     "pose": "point",
+     "say": "키는 아래쪽이 붙은 모양도 있고, 떨어진 모양도 있어요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "さ 사\n아래가 붙거나 떨어지거나",
+     "props": [
+      "T:さ:blue:gothic",
+      "T:さ:red"
+     ],
+     "pose": "point",
+     "say": "사도 똑같이 두 가지 모양이 있어요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "そ 소\n한 번에 or 끊어서",
+     "props": [
+      "T:そ:blue:gothic",
+      "T:そ:red"
+     ],
+     "pose": "think",
+     "say": "소는 한 번에 쓰기도 하고, 끊어 쓰기도 해요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "り 리\n이어지거나 떨어지거나",
+     "props": [
+      "T:り:blue:gothic",
+      "T:り:red"
+     ],
+     "pose": "think",
+     "say": "리는 두 획이 이어져 보이기도 해요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "ふ 후\n점처럼 끊어 쓰기",
+     "props": [
+      "T:ふ:blue:gothic",
+      "T:ふ:red"
+     ],
+     "pose": "point",
+     "say": "후는 글꼴에 따라 획이 이어지거나 끊어져요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "파랑 = 화면 글꼴\n빨강 = 손글씨풍",
+     "props": [
+      "T:きさ:blue:gothic",
+      "T:きさ:red"
+     ],
+     "pose": "pocket",
+     "say": "모양이 조금 달라도 같은 글자예요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "손으로 쓸 땐\n빨강을 따라 쓰기",
+     "props": [
+      "T:きさそ:red",
+      "pencil"
+     ],
+     "pose": "point",
+     "say": "직접 쓸 때는 손글씨 모양을 따라 써 보세요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "지금 가장 헷갈리는\n글자는?\n댓글로!",
+     "props": [
+      "question"
+     ],
+     "pose": "shrug",
+     "say": "지금 가장 헷갈리는 글자는 뭐예요? 댓글로 남겨 주세요."
+    }
+   ]
+  }
+ ]
+}

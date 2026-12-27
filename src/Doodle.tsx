@@ -283,10 +283,10 @@ const T_FS = 92;
 const unitW = (name: string): number => (name.startsWith("T:") ? Math.max(200, name.split(":")[1].length * T_FS * 1.02 + 24) : 200);
 
 const TextProp: React.FC<{ spec: string; w: number }> = ({ spec, w }) => {
-  const [, text, color] = spec.split(":");
+  const [, text, color, font] = spec.split(":"); // font "gothic" shows the printed letter shape
   const fill = color === "red" ? RED : color === "blue" ? BLUE : INK;
   return (
-    <text x={w / 2} y={100 + T_FS * 0.32} textAnchor="middle" fontSize={T_FS} fontWeight="700" fill={fill}>
+    <text x={w / 2} y={100 + T_FS * 0.32} textAnchor="middle" fontSize={T_FS} fontWeight="700" fill={fill} fontFamily={font === "gothic" ? "Yu Gothic, MS Gothic, sans-serif" : undefined}>
       {text}
     </text>
   );

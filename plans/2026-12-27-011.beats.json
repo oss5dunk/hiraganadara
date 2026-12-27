@@ -1,0 +1,125 @@
+{
+ "title": "さ·ち, い·り 구분법",
+ "source": [
+  "y9-Unb4cJPY",
+  "eP2cXwOeYOY"
+ ],
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "さ·ち, い·り\n헷갈리죠?",
+     "props": [
+      "T:さち:blue",
+      "question"
+     ],
+     "pose": "shrug",
+     "say": "거울처럼 닮은 글자들, 헷갈리죠?"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "さ 사\n열쇠 き에서 한 줄 빼기",
+     "props": [
+      "T:さ:red",
+      "T:🔑"
+     ],
+     "pose": "point",
+     "say": "사는 열쇠 모양에서 가로줄 하나를 뺀 거예요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "ち 치\n숫자 5를 닮음",
+     "props": [
+      "T:ち:red",
+      "T:🖐️"
+     ],
+     "pose": "think",
+     "say": "치는 숫자 오를 닮았어요. 배가 오른쪽으로 나와요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "さ ち\n사 치",
+     "props": [
+      "T:さち:blue"
+     ],
+     "pose": "point",
+     "say": "さ、ち。さ、ち。"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "い 이\n왼쪽이 길다",
+     "props": [
+      "T:い:red",
+      "T:⬅️"
+     ],
+     "pose": "point",
+     "say": "이는 왼쪽 획이 더 길어요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "り 리\n오른쪽이 길다",
+     "props": [
+      "T:り:red",
+      "T:➡️"
+     ],
+     "pose": "point",
+     "say": "리는 오른쪽 획이 더 길어요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "いす 의자",
+     "props": [
+      "T:いす:blue",
+      "T:🪑"
+     ],
+     "pose": "pocket",
+     "say": "이 한 글자 차이로 뜻이 달라져요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "りす 다람쥐",
+     "props": [
+      "T:りす:blue",
+      "T:🐿️"
+     ],
+     "pose": "pocket",
+     "say": "いす、りす。"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "그럼 くり는\n무슨 뜻일까?\n댓글로!",
+     "props": [
+      "T:くり:red",
+      "question"
+     ],
+     "pose": "shrug",
+     "say": "그럼 이 단어는 무슨 뜻일까요? 댓글로 남겨 주세요."
+    }
+   ]
+  }
+ ]
+}

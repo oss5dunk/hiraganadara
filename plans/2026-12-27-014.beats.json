@@ -1,0 +1,191 @@
+{
+ "title": "랜덤 복습 퀴즈",
+ "source": [
+  "iIqzrW-Zq18",
+  "4iuf_QGSGgk",
+  "xnam51Ukqrk"
+ ],
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "히라가나 랜덤 퀴즈\n6문제!",
+     "props": [
+      "T:あ?:blue"
+     ],
+     "pose": "shrug",
+     "say": "히라가나 랜덤 퀴즈예요. 여섯 문제, 바로 읽어 보세요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "1번\n뭐라고 읽을까?",
+     "props": [
+      "T:ろ:red",
+      "question"
+     ],
+     "pose": "think",
+     "say": "첫 번째 글자, 뭐라고 읽을까요?"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "ろ = 로",
+     "props": [
+      "T:ろ:blue",
+      "T:🛣️"
+     ],
+     "pose": "point",
+     "say": "ろ。"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "2번\n뭐라고 읽을까?",
+     "props": [
+      "T:ま:red",
+      "question"
+     ],
+     "pose": "think",
+     "say": "두 번째 글자, 뭐라고 읽을까요?"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "ま = 마",
+     "props": [
+      "T:ま:blue",
+      "T:🎤"
+     ],
+     "pose": "point",
+     "say": "ま。"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "3번\n뭐라고 읽을까?",
+     "props": [
+      "T:つ:red",
+      "question"
+     ],
+     "pose": "think",
+     "say": "세 번째 글자, 뭐라고 읽을까요?"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "つ = 츠",
+     "props": [
+      "T:つ:blue",
+      "T:🌊"
+     ],
+     "pose": "point",
+     "say": "つ。"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "4번\n뭐라고 읽을까?",
+     "props": [
+      "T:ぬ:red",
+      "question"
+     ],
+     "pose": "think",
+     "say": "네 번째 글자, 뭐라고 읽을까요?"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "ぬ = 누",
+     "props": [
+      "T:ぬ:blue",
+      "T:🍜"
+     ],
+     "pose": "point",
+     "say": "ぬ。"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "5번\n뭐라고 읽을까?",
+     "props": [
+      "T:ほ:red",
+      "question"
+     ],
+     "pose": "think",
+     "say": "다섯 번째 글자, 뭐라고 읽을까요?"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "ほ = 호",
+     "props": [
+      "T:ほ:blue",
+      "T:➕"
+     ],
+     "pose": "point",
+     "say": "ほ。"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "6번\n뭐라고 읽을까?",
+     "props": [
+      "T:よ:red",
+      "question"
+     ],
+     "pose": "think",
+     "say": "여섯 번째 글자, 뭐라고 읽을까요?"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "よ = 요",
+     "props": [
+      "T:よ:blue",
+      "T:🪀"
+     ],
+     "pose": "point",
+     "say": "よ。"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "몇 개 맞혔나요?\n댓글로!",
+     "props": [
+      "check",
+      "question"
+     ],
+     "pose": "shrug",
+     "say": "몇 개나 맞혔나요? 댓글로 남겨 주세요."
+    }
+   ]
+  }
+ ]
+}

@@ -29,4 +29,52 @@ export const VIDEOS: readonly VideoEntry[] = [
     name: "2026-12-25-002",
     thumb: { kicker: "왕초보 일본어 60초", line1: "あいうえお", line2: "그림으로 끝", props: ["gift", "house"], pose: "point", tagline: "あお는 무슨 뜻?" },
   },
+  {
+    name: "2026-12-27-003",
+    thumb: { kicker: "왕초보 일본어 60초", line1: "かきくけこ", line2: "그림으로 끝", props: ["T:🔑", "T:🐦"], pose: "point", tagline: "か줄, 그림으로 외우기" },
+  },
+  {
+    name: "2026-12-27-004",
+    thumb: { kicker: "왕초보 일본어 60초", line1: "さしすせそ", line2: "그림으로 끝", props: ["T:🍣", "T:🛝"], pose: "point", tagline: "さ줄, 그림으로 외우기" },
+  },
+  {
+    name: "2026-12-27-005",
+    thumb: { kicker: "왕초보 일본어 60초", line1: "たちつてと", line2: "그림으로 끝", props: ["T:🌊", "T:🐙"], pose: "point", tagline: "た줄, 그림으로 외우기" },
+  },
+  {
+    name: "2026-12-27-006",
+    thumb: { kicker: "왕초보 일본어 60초", line1: "なにぬねの", line2: "그림으로 끝", props: ["T:🐱", "T:🍜"], pose: "point", tagline: "な줄, 그림으로 외우기" },
+  },
+  {
+    name: "2026-12-27-007",
+    thumb: { kicker: "왕초보 일본어 60초", line1: "はひふへほ", line2: "그림으로 끝", props: ["T:😁", "T:🌸"], pose: "point", tagline: "は줄, 그림으로 외우기" },
+  },
+  {
+    name: "2026-12-27-008",
+    thumb: { kicker: "왕초보 일본어 60초", line1: "まみむめも", line2: "그림으로 끝", props: ["T:👁️", "T:🎤"], pose: "point", tagline: "ま줄, 그림으로 외우기" },
+  },
+  {
+    name: "2026-12-27-009",
+    thumb: { kicker: "왕초보 일본어 60초", line1: "らりるれろ", line2: "그림으로 끝", props: ["T:🎵", "T:🚗"], pose: "point", tagline: "ら줄, 그림으로 외우기" },
+  },
+  {
+    name: "2026-12-27-010",
+    thumb: { kicker: "왕초보 일본어 60초", line1: "やゆよわをん", line2: "마지막 6글자", props: ["T:🌴", "T:🪀"], pose: "point", tagline: "や·ゆ·よ·わ·を·ん" },
+  },
+  {
+    name: "2026-12-27-011",
+    thumb: { kicker: "왕초보 일본어 60초", line1: "さち いり", line2: "3초 구분", props: ["T:🪑", "T:🐿️"], pose: "point", tagline: "さ·ち, い·り 구분법" },
+  },
+  {
+    name: "2026-12-27-012",
+    thumb: { kicker: "왕초보 일본어 60초", line1: "ねれわぬ", line2: "끝만 보면 끝", props: ["T:🐈", "T:➰"], pose: "point", tagline: "ね·れ·わ·ぬ 구분법" },
+  },
+  {
+    name: "2026-12-27-013",
+    thumb: { kicker: "왕초보 일본어 60초", line1: "손글씨는", line2: "왜 다를까?", props: ["pencil", "T:き:red"], pose: "point", tagline: "인쇄체와 손글씨" },
+  },
+  {
+    name: "2026-12-27-014",
+    thumb: { kicker: "왕초보 일본어 60초", line1: "랜덤 퀴즈", line2: "몇 개 맞힐까", props: ["question", "check"], pose: "point", tagline: "랜덤 복습 퀴즈" },
+  },
 ];
