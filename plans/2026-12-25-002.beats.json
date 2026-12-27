@@ -107,6 +107,7 @@
    ]
   },
   {
+   "keep_tail": true,
    "beats": [
     {
      "text": "あい 사랑\nうえ 위",

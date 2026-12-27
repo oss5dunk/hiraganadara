@@ -86,8 +86,9 @@ def snap(a, t, rad=0.28):
     return bt
 
 
-def cut_at_ending(w):
-    """Drop the dummy word: cut inside the silence between the real ending and the dummy."""
+def cut_at_ending(w, keep=False):
+    """Drop the dummy word: cut inside the silence between the real ending and the dummy.
+    keep=True: the TTS never spoke the dummy, so cutting would remove a real word."""
     win = int(0.01 * SR)
     n = len(w) // win
     e = np.array([np.sqrt(np.mean(w[i * win:(i + 1) * win] ** 2)) for i in range(n)])
@@ -104,7 +105,7 @@ def cut_at_ending(w):
     while j >= 0 and e[j] <= TH:         # silence between the real ending and the dummy
         j -= 1
     gap = k - j                           # windows of silence
-    if 8 <= run <= 130 and gap >= 12:
+    if not keep and 8 <= run <= 130 and gap >= 12:
         cut = (j + 1) * win + min(int(0.28 * SR), int(gap * win * 0.7))
         out = w[:cut].copy()
         fo = min(len(out), int(0.05 * SR))
@@ -115,7 +116,7 @@ def cut_at_ending(w):
     out = w[: min(len(w), (end[-1] if len(end) else len(w)) + int(0.40 * SR))].copy()
     fo = min(len(out), int(0.18 * SR))
     out[-fo:] *= np.linspace(1, 0, fo, dtype=np.float32)
-    return out, "FALLBACK (no dummy gap found)"
+    return out, "kept whole (keep_tail)" if keep else "FALLBACK (no dummy gap found)"
 
 
 def main():
@@ -143,7 +144,7 @@ def main():
         w = mr.read_wav(str(cache / (sc["_id"] + ".wav")))[0]
         idx = np.where(np.abs(w) > 0.012)[0]
         w = w[max(0, idx[0] - int(0.03 * SR)):] if len(idx) else w
-        w, how = cut_at_ending(w)
+        w, how = cut_at_ending(w, sc.get("keep_tail", False))
         print(f"  scene {sc['_id']}: {len(w) / SR:.2f}s ({how})")
         t0 = len(track) / SR
         track = np.concatenate([track, w, np.zeros(int(GAP * SR), dtype=np.float32)])
