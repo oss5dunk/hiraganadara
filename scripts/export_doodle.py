@@ -185,12 +185,23 @@ def main():
                                        capture_output=True, check=True).stdout, dtype=np.float32)
     speech = v48[np.abs(v48) > 0.02]
     vrms = float(np.sqrt(np.mean(speech ** 2))) if len(speech) else 0.1
-    bgm = make_bgm.build(len(v48) / 48000 + 1)[: len(v48)]
+    story = plan.get("style") == "story"
+    if story:
+        import make_piano
+    bgm = (make_piano if story else make_bgm).build(len(v48) / 48000 + 1)[: len(v48)]
     bgm = bgm / max(1e-6, float(np.sqrt(np.mean(bgm ** 2)))) * vrms * 10 ** (BGM_DB / 20)
     fi, fo = int(0.8 * 48000), int(1.6 * 48000)
     bgm[:fi] *= np.linspace(0, 1, fi, dtype=np.float32)
     bgm[-fo:] *= np.linspace(1, 0, fo, dtype=np.float32)
     mix = v48 + bgm
+    if story:  # stamp thumps, timed like the hops in src/Story.tsx
+        hit = make_piano.thump() * vrms * 1.4
+        for b in beats:
+            if b.get("st") in ("readk", "reads"):
+                step = (b["b"] - b["a"]) * 0.92 / 5
+                for i in range(5):
+                    j = int((b["a"] + step * (i + 0.35)) * 48000)
+                    mix[j:j + len(hit)] += hit[: max(0, len(mix) - j)]
     pk = float(np.abs(mix).max())
     if pk > 0.95:
         mix *= 0.95 / pk

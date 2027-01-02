@@ -1,5 +1,6 @@
 import { CalculateMetadataFunction, Composition, staticFile } from "remotion";
 import { Doodle, DoodleThumb, DoodleTimeline } from "./Doodle";
+import { Story, StoryThumb } from "./Story";
 import { VIDEOS } from "./videos";
 
 // Duration, fps and the timeline data come from public/<name>.json (written by export_doodle.py).
@@ -17,7 +18,7 @@ export const MyComposition = () => {
         <Composition
           key={`d-${v.name}`}
           id={`Doodle-${v.name}`}
-          component={Doodle}
+          component={v.style === "story" ? (Story as unknown as typeof Doodle) : Doodle}
           durationInFrames={1500}
           fps={30}
           width={1080}
@@ -30,7 +31,7 @@ export const MyComposition = () => {
         <Composition
           key={`t-${v.name}`}
           id={`DThumb-${v.name}`}
-          component={DoodleThumb}
+          component={v.style === "story" ? (StoryThumb as unknown as typeof DoodleThumb) : DoodleThumb}
           durationInFrames={30}
           fps={30}
           width={1080}
